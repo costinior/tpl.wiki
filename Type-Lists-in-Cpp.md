@@ -6,13 +6,31 @@ With the advent of C++11/14 things have changed and although not explicitly stat
 # Motivation
 - explain drawbacks of Loki and MPL.
 - integrates well with existing C++11 code and std lib algorithms without the need of introducing new containers to hold the types 
-- a std::tuple becomes both vector of types at compile time and structure at run time.
+- a std::tuple can be thought as an array of types at compile time and a structure holding of objects arbitrary types at run time - thus the goal is to implement at compile time the same set of algorithms that a std::vector provides at run time.
 
 
 #Empty type
 More text here
 
+#Pack 
+More text here
+
+
 #Algorithms:
 1. Append
 1. IndexOf
 1. Insert
+1. Remove
+1. Replace
+1. Sort
+1. SlitAt
+1. Tranform
+1. TupleSize
+
+#Utils:
+1. ScatterHirarchy
+1. GenData
+1. Map enum values to their names
+
+#Miscellaneous:
+is_instantiation_of
