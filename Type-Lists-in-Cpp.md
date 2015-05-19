@@ -35,3 +35,6 @@ More text here
 
 #Miscellaneous:
 is_instantiation_of
+
+#How to install and compile
+#Supported platforms
